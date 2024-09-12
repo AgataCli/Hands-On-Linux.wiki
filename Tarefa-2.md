@@ -1,6 +1,6 @@
 # Comando Tarefa 2 - Hands On Linux
 
-**Abindo o kernel do linux**
+**Abindo o kernel do linux**/n
 cd ~/devtitans-kernel
 
 *Comando para abrir o arquivo blacklist.config como superusuário:*
