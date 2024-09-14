@@ -1,46 +1,23 @@
-Descreva quais comandos de terminal você usou para descarregar o driver padrão do esp32
+# Comandos para descarregar o driver
+Após modificar os arquivos "probe.c" e "Makefile", foi executado o comando make para obter o "probe.ko". Vale ressaltar que a principal mudança em probe.c se tratou da identificaçao dos ids do smartlamp (identificados com o comando LSMOD no terminal).
 
-Descreva brevemente quais comandos de terminal foram necessários para encontrar os ids do smartlamp
-
-Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
-
-# Tutorial Blacklist ‐ (PROBE ‐ CPX201)
-
-sudo rmmod cp210x
+Para conseguir ter o driver funcionando corretamente, foi necessário os seguintes passos:
+## Tutorial Blacklist ‐ (PROBE ‐ CPX201)
 
 sudo nano blacklist.conf (comentar o descomentar cp210x)
 
-sudo insmod probe.ko
+sudo rmmod cp210x (removendo o módulo de kernel do driver cp210x que pode ser carregado ao conectar o USB)
 
-sudo update-initramfs -u (atualizad o kernel)
+sudo update-initramfs -u (atualizad o kernel, porém em geral esse comando não funcionava e fez-se necessário reiniciar o computador)
 
-sudo dmesg -w
+sudo insmod probe.ko (instalar o driver)
+
+sudo dmesg -w (onde foi possível verificar a execução)
 
 
-# (REVISAR)
+**Responsáveis:**
 
-Abindo o kernel do linux:
-cd ~/devtitans-kernel
-Abrir o arquivo blacklist.config como superusuário:
-sudo -E -s nvim blacklist.conf
-
-Removendo o módulo de kernel do driver cp210x que pode ser carregado ao conectar o USB:
-devtitans-2@devtitans-08:/etc/modprobe.d$ sudo rmmod cp210x
-
-Visualizar o conteúdo do arquivo:
-devtitans-2@devtitans-08:/etc/modprobe.d$ cat blacklist.conf
-
-Utilizado para ver os dispositivos conectados e ver o Id do smartlamp:
-lsusb
-
-**Resposanveis por escrever o código:**
-
--Ágata Clícia
-
--Guilherme Silveira
-
--Samuel Brito
-
-**Resposavel pela documentação:**
-
--Lucas Nascimento
+-Ágata Brazão: retirada de dúvidas (principalmente sobre a blacklist) e execução
+-Guilherme Silveira: modificação do código, retirada de dúvidas (principalmente sobre a blacklist)
+-Samuel Brito: execução do driver
+-Lucas Nascimento: documentação
