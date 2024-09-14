@@ -4,7 +4,7 @@
   - GPIO34: Leitura do LDR através de um resistor (valor não definido).
   - Dois GND: Um para o LED e outro para o LDR.
 
-#Dúvidas e Solucoes:
+# Dúvidas e Solucoes:
    
     Dúvida  1: Lidar com as funcoes de escrita e leitura do analog
     Solucao 1: Ler a documentacao 
@@ -21,7 +21,7 @@
     - Dúvida 5: Valores bugados do LDR
     - Solucao 5: Aparentemente nosso LDR tá com mal contato e retorna 0 muitas vezes
 
-#Responsáveis
+# Responsáveis
   
     - Cristiano Góes     - Montagem do circuito na protoboard
     - Ágata Brazao       - Código do Firmware
