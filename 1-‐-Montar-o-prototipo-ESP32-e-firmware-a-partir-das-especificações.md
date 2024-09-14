@@ -1,3 +1,4 @@
+![Foto do protótipo](https://github.com/AgataCli/Hands-On-Linux/blob/main/esp32/equipe4_foto_prototipo.jpg)
 # Montagem 
 
   - GPIO26: Controle do LED com resistor (valor não definido).
