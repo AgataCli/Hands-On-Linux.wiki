@@ -7,8 +7,8 @@
 
 # Dúvidas e Solucoes:
    
-    Dúvida  1: Lidar com as funcoes de escrita e leitura do analog
-    Solucao 1: Ler a documentacao 
+    - Dúvida 1: Lidar com as funcoes de escrita e leitura do analog
+    - Solucao 1: Ler a documentacao 
 
     - Dúvida 2: Lidar com resistores (Enfrentamos problemas para setar corretamente a luminosidade do Led)
     - Solucao 2: Leituras de tutorias de montagem de firmware e ajuda dos tutores (Estávamos usando o resistor erroneamente)
