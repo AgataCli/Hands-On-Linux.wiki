@@ -17,7 +17,10 @@ sudo dmesg -w (onde foi possível verificar a execução)
 
 **Responsáveis:**
 
--Ágata Brazão: retirada de dúvidas (principalmente sobre a blacklist) e execução
+-Ágata Brazão: código, retirada de dúvidas (principalmente sobre a blacklist) e execução
+
 -Guilherme Silveira: modificação do código, retirada de dúvidas (principalmente sobre a blacklist)
+
 -Samuel Brito: execução do driver
+
 -Lucas Nascimento: documentação
